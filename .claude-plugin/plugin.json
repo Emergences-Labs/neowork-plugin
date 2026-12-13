@@ -1,0 +1,24 @@
+{
+  "name": "neowork",
+  "displayName": "NeoWork",
+  "version": "1.0.0",
+  "description": "Ask your assistant about your NeoWork work samples: which are open, how far each has got, and how each person did.",
+  "author": {
+    "name": "Emergences Labs",
+    "url": "https://neo-work.ai"
+  },
+  "homepage": "https://neo-work.ai",
+  "license": "MIT",
+  "keywords": [
+    "hiring",
+    "assessment",
+    "work sample",
+    "recruiting",
+    "talent"
+  ],
+  "icon": "./assets/neowork.png",
+  "documentationUrl": "https://hiring.neo-work.ai/support#article-ai-tools",
+  "supportUrl": "https://hiring.neo-work.ai/support",
+  "privacyPolicyUrl": "https://hiring.neo-work.ai/legal/privacy",
+  "termsOfServiceUrl": "https://legal.emergences.ai/terms"
+}

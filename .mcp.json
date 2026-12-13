@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "neowork": {
+      "type": "http",
+      "url": "https://hiring.neo-work.ai/mcp"
+    }
+  }
+}
