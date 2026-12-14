@@ -8,6 +8,7 @@
     "url": "https://neo-work.ai"
   },
   "homepage": "https://neo-work.ai",
+  "repository": "https://github.com/Emergences-Labs/neowork-plugin",
   "license": "MIT",
   "keywords": [
     "hiring",
@@ -16,7 +17,7 @@
     "recruiting",
     "talent"
   ],
-  "icon": "./assets/neowork.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://hiring.neo-work.ai/support#article-ai-tools",
   "supportUrl": "https://hiring.neo-work.ai/support",
   "privacyPolicyUrl": "https://hiring.neo-work.ai/legal/privacy",
